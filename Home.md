@@ -1,4 +1,4 @@
-# Welcome to the Bioinformatics-Scripts wiki!
+# Welcome to the Code-Bakery wiki!
 ![](https://www.genengnews.com/wp-content/uploads/2018/10/NGS_MainFigure_CristinaSpan%C3%B2.jpg)
 
 ***
