@@ -1,5 +1,5 @@
 # Welcome to the Bioinformatics-Scripts wiki!
-![](http://blog.illumina.com/images/default-source/Blog/cloud2.png?sfvrsn=0)
+![](https://www.genengnews.com/wp-content/uploads/2018/10/NGS_MainFigure_CristinaSpan%C3%B2.jpg)
 
 ***
 
@@ -12,4 +12,4 @@ This repository consists of specific bioinformatics problems solved by writing s
 
 
 
-`Image Courtesy: http://blog.illumina.com/`
+`Image Courtesy: https://www.genengnews.com/magazine/309/sequencing-within-reach/`
